@@ -22,7 +22,7 @@ function Dashboard() {
   const [selectedUser, setSelectedUser] = useState(null);
 
   const [currentPage, setCurrentPage] = useState(1);
-  const [usersPerPage, setUsersPerPage] = useState(10);
+  const [usersPerPage, setUsersPerPage] = useState(5);
 
   const [sortOrder, setSortOrder] = useState("");
   const [showFilter, setShowFilter] = useState(false);
@@ -234,7 +234,7 @@ function Dashboard() {
             setCurrentPage(1);
           }}
         >
-          <option value="10">10</option>
+          <option value="5">5</option>
           <option value="25">25</option>
           <option value="50">50</option>
           <option value="100">100</option>
